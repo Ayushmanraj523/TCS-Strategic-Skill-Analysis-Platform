@@ -1,0 +1,915 @@
+EmployeeID,Skill
+E001,SQL
+E001,Node.js
+E001,Java
+E001,React
+E002,React
+E002,SQL
+E002,Docker
+E002,Azure
+E003,React
+E003,AWS
+E004,Java
+E004,React
+E004,Excel
+E005,Machine Learning
+E005,Power BI
+E006,Docker
+E006,React
+E006,Power BI
+E007,AWS
+E007,Java
+E007,Azure
+E008,Java
+E008,Power BI
+E008,Kubernetes
+E009,Power BI
+E009,Python
+E009,Java
+E010,Machine Learning
+E010,SQL
+E011,Machine Learning
+E011,Excel
+E012,React
+E012,Python
+E012,Azure
+E012,Power BI
+E013,Kubernetes
+E013,Node.js
+E013,Power BI
+E013,AWS
+E014,React
+E014,Node.js
+E014,Python
+E014,Power BI
+E015,Machine Learning
+E015,AWS
+E015,Kubernetes
+E015,Azure
+E016,Power BI
+E016,SQL
+E016,Java
+E017,Power BI
+E017,SQL
+E017,AWS
+E018,AWS
+E018,SQL
+E018,Java
+E018,Azure
+E019,Java
+E019,Power BI
+E019,Docker
+E020,Node.js
+E020,Power BI
+E020,React
+E020,Python
+E021,Docker
+E021,AWS
+E022,AWS
+E022,Java
+E022,Excel
+E022,Machine Learning
+E023,Python
+E023,Node.js
+E023,Docker
+E024,Java
+E024,SQL
+E024,Kubernetes
+E024,AWS
+E025,Power BI
+E025,SQL
+E025,Excel
+E025,Machine Learning
+E026,Java
+E026,Kubernetes
+E027,Kubernetes
+E027,AWS
+E028,Azure
+E028,Power BI
+E029,Kubernetes
+E029,Machine Learning
+E030,Node.js
+E030,Python
+E030,Machine Learning
+E031,Java
+E031,React
+E032,Kubernetes
+E032,Azure
+E032,AWS
+E033,Machine Learning
+E033,Java
+E034,Kubernetes
+E034,Python
+E034,Power BI
+E034,SQL
+E035,Power BI
+E035,Node.js
+E035,SQL
+E035,Docker
+E036,React
+E036,Python
+E036,Node.js
+E036,Azure
+E037,AWS
+E037,Machine Learning
+E037,Power BI
+E038,Node.js
+E038,Power BI
+E038,Java
+E039,Power BI
+E039,React
+E039,AWS
+E039,SQL
+E040,Power BI
+E040,Java
+E040,React
+E041,Azure
+E041,Power BI
+E041,Excel
+E042,Azure
+E042,Machine Learning
+E042,SQL
+E043,Node.js
+E043,Excel
+E044,Node.js
+E044,Java
+E044,React
+E045,Kubernetes
+E045,Power BI
+E045,SQL
+E046,Machine Learning
+E046,Java
+E046,React
+E046,Kubernetes
+E047,Power BI
+E047,SQL
+E047,Machine Learning
+E048,React
+E048,AWS
+E048,Java
+E048,Python
+E049,SQL
+E049,Machine Learning
+E050,AWS
+E050,React
+E050,Docker
+E051,SQL
+E051,Docker
+E051,Azure
+E051,Kubernetes
+E052,Excel
+E052,Kubernetes
+E053,Power BI
+E053,Node.js
+E053,SQL
+E053,Kubernetes
+E054,Node.js
+E054,Python
+E054,Docker
+E055,Excel
+E055,Machine Learning
+E055,Kubernetes
+E056,Power BI
+E056,Excel
+E056,Machine Learning
+E056,AWS
+E057,React
+E057,Excel
+E058,React
+E058,Docker
+E058,Excel
+E059,Power BI
+E059,React
+E060,Python
+E060,Power BI
+E060,Azure
+E060,SQL
+E061,Node.js
+E061,Azure
+E061,Docker
+E062,Python
+E062,SQL
+E063,Java
+E063,Kubernetes
+E063,Azure
+E063,Machine Learning
+E064,Machine Learning
+E064,Power BI
+E065,Power BI
+E065,Node.js
+E065,SQL
+E065,Java
+E066,Node.js
+E066,Power BI
+E066,Excel
+E067,Java
+E067,Azure
+E067,AWS
+E067,Node.js
+E068,Java
+E068,React
+E069,AWS
+E069,SQL
+E070,Java
+E070,Machine Learning
+E070,Docker
+E071,Azure
+E071,AWS
+E071,Power BI
+E072,SQL
+E072,Power BI
+E072,Python
+E072,Docker
+E073,Machine Learning
+E073,Excel
+E073,Java
+E074,React
+E074,Java
+E074,SQL
+E075,Kubernetes
+E075,React
+E075,Azure
+E075,Docker
+E076,Python
+E076,Kubernetes
+E077,Machine Learning
+E077,Power BI
+E077,Python
+E078,Kubernetes
+E078,Java
+E078,Azure
+E078,Docker
+E079,Docker
+E079,Machine Learning
+E079,Node.js
+E080,AWS
+E080,Power BI
+E080,Excel
+E080,Kubernetes
+E081,SQL
+E081,Excel
+E081,Machine Learning
+E082,Python
+E082,React
+E083,Excel
+E083,Java
+E084,Docker
+E084,Machine Learning
+E085,Excel
+E085,AWS
+E085,Machine Learning
+E085,Java
+E086,SQL
+E086,React
+E086,AWS
+E087,Azure
+E087,Machine Learning
+E087,Java
+E087,Kubernetes
+E088,Machine Learning
+E088,Docker
+E088,Azure
+E089,AWS
+E089,Machine Learning
+E089,Node.js
+E089,Java
+E090,SQL
+E090,Machine Learning
+E091,Power BI
+E091,Excel
+E092,Power BI
+E092,Docker
+E092,Node.js
+E093,Azure
+E093,Excel
+E093,Docker
+E093,Kubernetes
+E094,Power BI
+E094,Node.js
+E095,Node.js
+E095,Azure
+E096,Java
+E096,Node.js
+E096,Excel
+E096,Machine Learning
+E097,Node.js
+E097,Excel
+E098,Kubernetes
+E098,Node.js
+E098,Excel
+E099,Docker
+E099,AWS
+E099,Azure
+E100,React
+E100,Machine Learning
+E100,Python
+E101,Node.js
+E101,Machine Learning
+E101,React
+E102,Excel
+E102,Node.js
+E102,Docker
+E103,Excel
+E103,SQL
+E103,React
+E104,Excel
+E104,Node.js
+E105,AWS
+E105,Kubernetes
+E106,React
+E106,Azure
+E106,Machine Learning
+E106,Excel
+E107,Kubernetes
+E107,Python
+E107,Azure
+E108,Machine Learning
+E108,Java
+E108,Kubernetes
+E108,Node.js
+E109,Python
+E109,Node.js
+E109,Docker
+E109,Kubernetes
+E110,React
+E110,AWS
+E110,Excel
+E110,Node.js
+E111,Kubernetes
+E111,Azure
+E112,React
+E112,Docker
+E112,AWS
+E112,Node.js
+E113,Machine Learning
+E113,Excel
+E113,AWS
+E114,Excel
+E114,Azure
+E115,AWS
+E115,Node.js
+E116,Python
+E116,Kubernetes
+E117,React
+E117,Kubernetes
+E117,Docker
+E117,AWS
+E118,Azure
+E118,Node.js
+E118,Python
+E118,Kubernetes
+E119,SQL
+E119,Node.js
+E119,Java
+E120,Node.js
+E120,Excel
+E120,Azure
+E121,Azure
+E121,SQL
+E121,Power BI
+E122,Node.js
+E122,Java
+E122,React
+E122,SQL
+E123,Java
+E123,Docker
+E123,Azure
+E123,Kubernetes
+E124,Excel
+E124,SQL
+E124,Java
+E124,Python
+E125,Machine Learning
+E125,SQL
+E125,Node.js
+E125,Power BI
+E126,AWS
+E126,Java
+E126,Python
+E127,Machine Learning
+E127,AWS
+E127,Java
+E127,Python
+E128,SQL
+E128,React
+E128,AWS
+E129,Machine Learning
+E129,SQL
+E130,Azure
+E130,AWS
+E130,Machine Learning
+E130,React
+E131,Node.js
+E131,Kubernetes
+E131,SQL
+E132,AWS
+E132,Machine Learning
+E133,Machine Learning
+E133,Azure
+E134,Node.js
+E134,Java
+E134,Docker
+E134,Machine Learning
+E135,AWS
+E135,Azure
+E135,Java
+E135,React
+E136,React
+E136,Power BI
+E136,Java
+E137,Docker
+E137,AWS
+E137,Kubernetes
+E137,Machine Learning
+E138,Excel
+E138,Python
+E139,React
+E139,Machine Learning
+E139,Docker
+E139,Kubernetes
+E140,SQL
+E140,Java
+E140,React
+E141,SQL
+E141,Python
+E141,Azure
+E142,Azure
+E142,Docker
+E142,Node.js
+E142,Power BI
+E143,SQL
+E143,Docker
+E144,Excel
+E144,React
+E144,Kubernetes
+E144,Java
+E145,Python
+E145,Node.js
+E145,Machine Learning
+E145,Docker
+E146,Docker
+E146,AWS
+E146,Kubernetes
+E147,Python
+E147,Node.js
+E148,SQL
+E148,Excel
+E149,Docker
+E149,Java
+E149,React
+E150,SQL
+E150,Kubernetes
+E151,SQL
+E151,Node.js
+E151,Kubernetes
+E152,Excel
+E152,Python
+E153,Azure
+E153,Power BI
+E153,React
+E154,AWS
+E154,Azure
+E154,Python
+E155,Azure
+E155,SQL
+E155,Docker
+E155,Python
+E156,SQL
+E156,Python
+E156,AWS
+E156,Kubernetes
+E157,AWS
+E157,React
+E157,Kubernetes
+E157,SQL
+E158,SQL
+E158,Docker
+E158,Kubernetes
+E158,Java
+E159,Power BI
+E159,Excel
+E160,Docker
+E160,Node.js
+E160,Azure
+E160,Excel
+E161,Azure
+E161,SQL
+E162,AWS
+E162,Python
+E163,Docker
+E163,SQL
+E164,AWS
+E164,Java
+E165,React
+E165,Docker
+E165,Java
+E166,SQL
+E166,Machine Learning
+E166,AWS
+E167,SQL
+E167,Docker
+E167,Excel
+E168,Machine Learning
+E168,Python
+E168,Docker
+E168,Azure
+E169,Docker
+E169,Node.js
+E169,Excel
+E169,Python
+E170,React
+E170,Node.js
+E170,Python
+E171,Kubernetes
+E171,Node.js
+E171,React
+E171,Java
+E172,Java
+E172,Machine Learning
+E172,SQL
+E173,Python
+E173,Machine Learning
+E174,Node.js
+E174,Azure
+E174,Power BI
+E174,Kubernetes
+E175,Kubernetes
+E175,AWS
+E175,Excel
+E176,React
+E176,SQL
+E176,Excel
+E176,AWS
+E177,Java
+E177,Excel
+E177,React
+E178,Docker
+E178,Power BI
+E178,SQL
+E179,Azure
+E179,Java
+E180,React
+E180,Kubernetes
+E180,Azure
+E181,AWS
+E181,Power BI
+E181,Azure
+E182,Azure
+E182,Java
+E182,Machine Learning
+E182,Node.js
+E183,Power BI
+E183,Machine Learning
+E183,Excel
+E184,Docker
+E184,Java
+E184,React
+E184,Machine Learning
+E185,Azure
+E185,Java
+E185,Python
+E186,Node.js
+E186,Kubernetes
+E187,React
+E187,Node.js
+E188,Power BI
+E188,Python
+E189,Power BI
+E189,SQL
+E189,Node.js
+E190,Azure
+E190,Excel
+E191,Node.js
+E191,Azure
+E192,SQL
+E192,Excel
+E193,Excel
+E193,Java
+E193,Machine Learning
+E193,Node.js
+E194,Python
+E194,Java
+E194,Node.js
+E195,Docker
+E195,Machine Learning
+E195,Power BI
+E195,React
+E196,SQL
+E196,Java
+E196,React
+E197,Java
+E197,Excel
+E197,Node.js
+E198,Node.js
+E198,Docker
+E198,Python
+E199,Azure
+E199,AWS
+E200,Power BI
+E200,Kubernetes
+E201,Azure
+E201,Excel
+E201,React
+E202,SQL
+E202,Kubernetes
+E202,Power BI
+E203,AWS
+E203,Machine Learning
+E203,SQL
+E204,Machine Learning
+E204,React
+E204,SQL
+E205,Machine Learning
+E205,Java
+E205,Node.js
+E206,Docker
+E206,Excel
+E206,Kubernetes
+E207,SQL
+E207,Java
+E207,Machine Learning
+E207,React
+E208,Java
+E208,Kubernetes
+E208,React
+E208,Machine Learning
+E209,Excel
+E209,Power BI
+E209,Azure
+E210,Azure
+E210,Power BI
+E211,Azure
+E211,React
+E211,AWS
+E212,Python
+E212,Azure
+E212,Excel
+E213,Kubernetes
+E213,Python
+E213,Machine Learning
+E213,AWS
+E214,Excel
+E214,Python
+E214,React
+E215,Machine Learning
+E215,Python
+E215,Node.js
+E216,Machine Learning
+E216,Docker
+E217,AWS
+E217,SQL
+E217,Excel
+E217,Docker
+E218,Java
+E218,Docker
+E219,Kubernetes
+E219,AWS
+E219,Node.js
+E219,Docker
+E220,Node.js
+E220,AWS
+E221,Kubernetes
+E221,Docker
+E221,React
+E221,Machine Learning
+E222,Azure
+E222,Node.js
+E222,AWS
+E223,Azure
+E223,Node.js
+E224,React
+E224,Java
+E224,SQL
+E224,Excel
+E225,Excel
+E225,Kubernetes
+E226,Java
+E226,Docker
+E226,AWS
+E226,Power BI
+E227,Java
+E227,React
+E228,Excel
+E228,SQL
+E228,Machine Learning
+E228,Docker
+E229,React
+E229,AWS
+E229,Power BI
+E230,SQL
+E230,Azure
+E231,Node.js
+E231,Excel
+E232,Azure
+E232,Excel
+E232,AWS
+E232,Java
+E233,React
+E233,Docker
+E233,Node.js
+E233,Azure
+E234,React
+E234,AWS
+E234,Python
+E234,SQL
+E235,Machine Learning
+E235,React
+E235,Power BI
+E236,Node.js
+E236,Machine Learning
+E236,SQL
+E237,Power BI
+E237,Excel
+E238,Power BI
+E238,AWS
+E238,Excel
+E239,Azure
+E239,Kubernetes
+E240,Excel
+E240,Azure
+E240,Java
+E240,Node.js
+E241,SQL
+E241,Excel
+E241,Java
+E241,Machine Learning
+E242,Power BI
+E242,Docker
+E242,React
+E243,Kubernetes
+E243,Power BI
+E243,Azure
+E243,Docker
+E244,AWS
+E244,Java
+E244,Python
+E245,React
+E245,Node.js
+E245,Python
+E245,Kubernetes
+E246,Kubernetes
+E246,SQL
+E247,React
+E247,Machine Learning
+E247,Node.js
+E248,Docker
+E248,Node.js
+E249,Python
+E249,SQL
+E249,Java
+E250,Node.js
+E250,SQL
+E250,Machine Learning
+E250,Python
+E251,Azure
+E251,Node.js
+E251,Machine Learning
+E252,React
+E252,SQL
+E252,Excel
+E252,Kubernetes
+E253,Node.js
+E253,Java
+E254,SQL
+E254,Docker
+E254,Kubernetes
+E254,Java
+E255,Python
+E255,Java
+E255,Excel
+E255,SQL
+E256,Java
+E256,Machine Learning
+E256,Azure
+E257,Kubernetes
+E257,AWS
+E258,Java
+E258,Kubernetes
+E258,Power BI
+E259,Kubernetes
+E259,Azure
+E260,Python
+E260,Node.js
+E260,Docker
+E260,Power BI
+E261,Kubernetes
+E261,Power BI
+E261,AWS
+E261,Excel
+E262,Machine Learning
+E262,SQL
+E263,AWS
+E263,Java
+E263,React
+E264,Excel
+E264,React
+E264,AWS
+E264,Kubernetes
+E265,Python
+E265,Docker
+E265,React
+E265,Node.js
+E266,Node.js
+E266,AWS
+E266,Docker
+E267,AWS
+E267,Java
+E267,Kubernetes
+E268,Java
+E268,Kubernetes
+E269,Kubernetes
+E269,Java
+E270,React
+E270,Azure
+E271,Excel
+E271,Python
+E271,SQL
+E272,Java
+E272,Kubernetes
+E272,Power BI
+E273,Azure
+E273,AWS
+E273,Java
+E273,Node.js
+E274,Docker
+E274,Power BI
+E274,Kubernetes
+E274,SQL
+E275,AWS
+E275,Python
+E275,Kubernetes
+E275,Machine Learning
+E276,Machine Learning
+E276,Excel
+E276,Python
+E277,Azure
+E277,Kubernetes
+E278,Excel
+E278,Kubernetes
+E278,Python
+E279,Azure
+E279,React
+E279,Kubernetes
+E279,Java
+E280,Java
+E280,React
+E280,Python
+E281,Kubernetes
+E281,Machine Learning
+E281,Node.js
+E281,React
+E282,Node.js
+E282,Excel
+E283,Excel
+E283,Java
+E283,Kubernetes
+E283,Node.js
+E284,Docker
+E284,Java
+E284,Kubernetes
+E285,Python
+E285,SQL
+E286,Machine Learning
+E286,Node.js
+E286,Java
+E287,Node.js
+E287,Machine Learning
+E288,React
+E288,Python
+E288,SQL
+E289,Node.js
+E289,AWS
+E290,Python
+E290,Power BI
+E291,Python
+E291,React
+E291,Excel
+E291,Kubernetes
+E292,Excel
+E292,Machine Learning
+E292,React
+E293,React
+E293,Power BI
+E294,Excel
+E294,Machine Learning
+E294,SQL
+E294,Python
+E295,AWS
+E295,Kubernetes
+E295,Power BI
+E296,Azure
+E296,Docker
+E296,Excel
+E296,Node.js
+E297,Power BI
+E297,Docker
+E298,Azure
+E298,AWS
+E298,Node.js
+E299,Machine Learning
+E299,AWS
+E299,React
+E300,Node.js
+E300,Azure
+E300,Java
+E300,Power BI

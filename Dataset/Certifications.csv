@@ -1,0 +1,449 @@
+EmployeeID,Certification
+E001,Google Data Analytics
+E001,Oracle SQL
+E002,Google Data Analytics
+E003,AWS Cloud Practitioner
+E003,Power BI Data Analyst
+E004,Python Associate
+E005,Oracle SQL
+E005,Python Associate
+E006,AWS Cloud Practitioner
+E006,Power BI Data Analyst
+E007,Power BI Data Analyst
+E007,Oracle SQL
+E008,Oracle SQL
+E009,Power BI Data Analyst
+E010,Power BI Data Analyst
+E010,AWS Cloud Practitioner
+E011,Power BI Data Analyst
+E012,Python Associate
+E013,Power BI Data Analyst
+E013,Azure Fundamentals
+E014,Google Data Analytics
+E014,Azure Fundamentals
+E015,Oracle SQL
+E016,Oracle SQL
+E017,Google Data Analytics
+E018,AWS Cloud Practitioner
+E019,Azure Fundamentals
+E020,Power BI Data Analyst
+E020,Python Associate
+E021,Python Associate
+E022,Google Data Analytics
+E022,Azure Fundamentals
+E023,Google Data Analytics
+E024,Azure Fundamentals
+E024,Google Data Analytics
+E025,Azure Fundamentals
+E025,Oracle SQL
+E026,Oracle SQL
+E026,Google Data Analytics
+E027,Google Data Analytics
+E028,Python Associate
+E029,Oracle SQL
+E029,AWS Cloud Practitioner
+E030,Azure Fundamentals
+E031,AWS Cloud Practitioner
+E031,Azure Fundamentals
+E032,AWS Cloud Practitioner
+E033,Power BI Data Analyst
+E034,Oracle SQL
+E035,Python Associate
+E035,Azure Fundamentals
+E036,Azure Fundamentals
+E037,Google Data Analytics
+E038,Oracle SQL
+E039,Google Data Analytics
+E039,Power BI Data Analyst
+E040,AWS Cloud Practitioner
+E041,Power BI Data Analyst
+E042,Power BI Data Analyst
+E043,AWS Cloud Practitioner
+E044,Python Associate
+E045,Python Associate
+E045,Azure Fundamentals
+E046,Python Associate
+E047,Python Associate
+E047,Azure Fundamentals
+E048,Google Data Analytics
+E049,AWS Cloud Practitioner
+E049,Python Associate
+E050,AWS Cloud Practitioner
+E051,Azure Fundamentals
+E052,Azure Fundamentals
+E052,Python Associate
+E053,Power BI Data Analyst
+E053,Google Data Analytics
+E054,Google Data Analytics
+E054,Power BI Data Analyst
+E055,Google Data Analytics
+E056,Oracle SQL
+E056,Google Data Analytics
+E057,Oracle SQL
+E058,Google Data Analytics
+E059,Power BI Data Analyst
+E060,Google Data Analytics
+E061,Google Data Analytics
+E062,Power BI Data Analyst
+E063,AWS Cloud Practitioner
+E064,Oracle SQL
+E064,Python Associate
+E065,Azure Fundamentals
+E065,Python Associate
+E066,Oracle SQL
+E066,Python Associate
+E067,Python Associate
+E068,Python Associate
+E068,Oracle SQL
+E069,Google Data Analytics
+E070,Python Associate
+E070,Azure Fundamentals
+E071,Python Associate
+E072,Oracle SQL
+E073,Oracle SQL
+E073,Power BI Data Analyst
+E074,Azure Fundamentals
+E074,Power BI Data Analyst
+E075,Azure Fundamentals
+E076,Power BI Data Analyst
+E076,Python Associate
+E077,Azure Fundamentals
+E078,Python Associate
+E078,Azure Fundamentals
+E079,Power BI Data Analyst
+E079,Google Data Analytics
+E080,Power BI Data Analyst
+E080,Python Associate
+E081,Oracle SQL
+E081,Power BI Data Analyst
+E082,AWS Cloud Practitioner
+E082,Azure Fundamentals
+E083,AWS Cloud Practitioner
+E084,Google Data Analytics
+E085,Google Data Analytics
+E085,Oracle SQL
+E086,Azure Fundamentals
+E087,Azure Fundamentals
+E087,Power BI Data Analyst
+E088,Google Data Analytics
+E089,Google Data Analytics
+E090,Power BI Data Analyst
+E090,Oracle SQL
+E091,Python Associate
+E091,Azure Fundamentals
+E092,AWS Cloud Practitioner
+E093,Python Associate
+E094,AWS Cloud Practitioner
+E095,Google Data Analytics
+E095,AWS Cloud Practitioner
+E096,Power BI Data Analyst
+E096,AWS Cloud Practitioner
+E097,AWS Cloud Practitioner
+E098,Oracle SQL
+E098,Power BI Data Analyst
+E099,Azure Fundamentals
+E100,Oracle SQL
+E101,Python Associate
+E102,Python Associate
+E103,Azure Fundamentals
+E104,Oracle SQL
+E105,AWS Cloud Practitioner
+E105,Power BI Data Analyst
+E106,Azure Fundamentals
+E107,Azure Fundamentals
+E108,Google Data Analytics
+E108,Oracle SQL
+E109,Power BI Data Analyst
+E109,Python Associate
+E110,Azure Fundamentals
+E110,Oracle SQL
+E111,AWS Cloud Practitioner
+E112,AWS Cloud Practitioner
+E112,Oracle SQL
+E113,Azure Fundamentals
+E114,AWS Cloud Practitioner
+E115,Oracle SQL
+E116,Python Associate
+E116,AWS Cloud Practitioner
+E117,AWS Cloud Practitioner
+E117,Azure Fundamentals
+E118,Google Data Analytics
+E119,AWS Cloud Practitioner
+E119,Python Associate
+E120,Power BI Data Analyst
+E121,Python Associate
+E122,Azure Fundamentals
+E123,Oracle SQL
+E124,Azure Fundamentals
+E125,Azure Fundamentals
+E125,Oracle SQL
+E126,AWS Cloud Practitioner
+E126,Azure Fundamentals
+E127,AWS Cloud Practitioner
+E127,Python Associate
+E128,Azure Fundamentals
+E128,Power BI Data Analyst
+E129,Azure Fundamentals
+E129,AWS Cloud Practitioner
+E130,Power BI Data Analyst
+E131,Google Data Analytics
+E132,AWS Cloud Practitioner
+E133,Power BI Data Analyst
+E133,Google Data Analytics
+E134,Power BI Data Analyst
+E135,Python Associate
+E135,Google Data Analytics
+E136,Python Associate
+E137,AWS Cloud Practitioner
+E137,Power BI Data Analyst
+E138,AWS Cloud Practitioner
+E139,Python Associate
+E140,Python Associate
+E140,Power BI Data Analyst
+E141,Python Associate
+E141,Oracle SQL
+E142,Google Data Analytics
+E143,Google Data Analytics
+E143,Python Associate
+E144,Google Data Analytics
+E145,AWS Cloud Practitioner
+E146,Azure Fundamentals
+E146,Power BI Data Analyst
+E147,Power BI Data Analyst
+E147,Azure Fundamentals
+E148,Python Associate
+E149,Google Data Analytics
+E150,Python Associate
+E151,Azure Fundamentals
+E151,Oracle SQL
+E152,Python Associate
+E153,Google Data Analytics
+E154,Azure Fundamentals
+E154,Power BI Data Analyst
+E155,Azure Fundamentals
+E156,Google Data Analytics
+E157,Google Data Analytics
+E158,Python Associate
+E159,Python Associate
+E160,Oracle SQL
+E160,Google Data Analytics
+E161,AWS Cloud Practitioner
+E161,Python Associate
+E162,Python Associate
+E162,AWS Cloud Practitioner
+E163,AWS Cloud Practitioner
+E163,Power BI Data Analyst
+E164,Google Data Analytics
+E165,Oracle SQL
+E166,Power BI Data Analyst
+E167,Google Data Analytics
+E168,Oracle SQL
+E168,Google Data Analytics
+E169,Azure Fundamentals
+E169,Oracle SQL
+E170,AWS Cloud Practitioner
+E170,Google Data Analytics
+E171,Oracle SQL
+E171,AWS Cloud Practitioner
+E172,Azure Fundamentals
+E172,Python Associate
+E173,Azure Fundamentals
+E173,Power BI Data Analyst
+E174,AWS Cloud Practitioner
+E175,Azure Fundamentals
+E175,Google Data Analytics
+E176,Python Associate
+E176,Google Data Analytics
+E177,Python Associate
+E178,Power BI Data Analyst
+E178,Google Data Analytics
+E179,AWS Cloud Practitioner
+E179,Azure Fundamentals
+E180,Python Associate
+E180,Google Data Analytics
+E181,Python Associate
+E181,Oracle SQL
+E182,Power BI Data Analyst
+E183,AWS Cloud Practitioner
+E184,AWS Cloud Practitioner
+E185,Power BI Data Analyst
+E186,Oracle SQL
+E186,Azure Fundamentals
+E187,Azure Fundamentals
+E187,Oracle SQL
+E188,Oracle SQL
+E189,Power BI Data Analyst
+E189,Google Data Analytics
+E190,AWS Cloud Practitioner
+E190,Azure Fundamentals
+E191,Python Associate
+E191,AWS Cloud Practitioner
+E192,Google Data Analytics
+E192,Oracle SQL
+E193,Google Data Analytics
+E193,Oracle SQL
+E194,Google Data Analytics
+E194,Power BI Data Analyst
+E195,Power BI Data Analyst
+E196,AWS Cloud Practitioner
+E197,Oracle SQL
+E197,Google Data Analytics
+E198,Azure Fundamentals
+E199,Oracle SQL
+E199,Power BI Data Analyst
+E200,Python Associate
+E201,Oracle SQL
+E201,Google Data Analytics
+E202,AWS Cloud Practitioner
+E202,Google Data Analytics
+E203,Power BI Data Analyst
+E203,Python Associate
+E204,Google Data Analytics
+E205,Azure Fundamentals
+E206,Google Data Analytics
+E207,AWS Cloud Practitioner
+E207,Power BI Data Analyst
+E208,Power BI Data Analyst
+E209,Python Associate
+E209,AWS Cloud Practitioner
+E210,Azure Fundamentals
+E210,Power BI Data Analyst
+E211,Power BI Data Analyst
+E212,Oracle SQL
+E212,Google Data Analytics
+E213,Python Associate
+E214,Azure Fundamentals
+E214,Python Associate
+E215,AWS Cloud Practitioner
+E216,Oracle SQL
+E217,AWS Cloud Practitioner
+E217,Azure Fundamentals
+E218,AWS Cloud Practitioner
+E218,Oracle SQL
+E219,Google Data Analytics
+E219,Azure Fundamentals
+E220,Oracle SQL
+E220,AWS Cloud Practitioner
+E221,Google Data Analytics
+E221,Python Associate
+E222,Python Associate
+E222,Oracle SQL
+E223,Google Data Analytics
+E224,Python Associate
+E224,Google Data Analytics
+E225,Power BI Data Analyst
+E226,AWS Cloud Practitioner
+E226,Python Associate
+E227,Power BI Data Analyst
+E228,Python Associate
+E229,Azure Fundamentals
+E230,Azure Fundamentals
+E230,Python Associate
+E231,AWS Cloud Practitioner
+E231,Python Associate
+E232,Power BI Data Analyst
+E232,Azure Fundamentals
+E233,Oracle SQL
+E234,AWS Cloud Practitioner
+E234,Python Associate
+E235,Azure Fundamentals
+E235,Google Data Analytics
+E236,Azure Fundamentals
+E236,Google Data Analytics
+E237,Python Associate
+E237,Azure Fundamentals
+E238,Google Data Analytics
+E239,Oracle SQL
+E239,Python Associate
+E240,Azure Fundamentals
+E241,Python Associate
+E241,Azure Fundamentals
+E242,Google Data Analytics
+E243,Azure Fundamentals
+E243,Oracle SQL
+E244,Azure Fundamentals
+E244,Python Associate
+E245,Oracle SQL
+E245,Azure Fundamentals
+E246,Oracle SQL
+E246,Google Data Analytics
+E247,Python Associate
+E248,Oracle SQL
+E248,Google Data Analytics
+E249,Oracle SQL
+E250,AWS Cloud Practitioner
+E250,Azure Fundamentals
+E251,Python Associate
+E252,Power BI Data Analyst
+E253,Oracle SQL
+E254,Python Associate
+E254,Oracle SQL
+E255,Azure Fundamentals
+E255,Oracle SQL
+E256,Google Data Analytics
+E256,AWS Cloud Practitioner
+E257,AWS Cloud Practitioner
+E258,Google Data Analytics
+E259,Azure Fundamentals
+E259,Google Data Analytics
+E260,Oracle SQL
+E261,Azure Fundamentals
+E262,Oracle SQL
+E262,AWS Cloud Practitioner
+E263,Power BI Data Analyst
+E264,Google Data Analytics
+E265,Google Data Analytics
+E265,Python Associate
+E266,Azure Fundamentals
+E267,AWS Cloud Practitioner
+E268,Python Associate
+E269,Python Associate
+E269,Oracle SQL
+E270,Oracle SQL
+E270,Azure Fundamentals
+E271,Python Associate
+E272,Oracle SQL
+E272,Google Data Analytics
+E273,Power BI Data Analyst
+E273,Azure Fundamentals
+E274,AWS Cloud Practitioner
+E275,Azure Fundamentals
+E275,AWS Cloud Practitioner
+E276,Google Data Analytics
+E277,AWS Cloud Practitioner
+E278,Python Associate
+E278,Oracle SQL
+E279,AWS Cloud Practitioner
+E279,Azure Fundamentals
+E280,Google Data Analytics
+E280,AWS Cloud Practitioner
+E281,Oracle SQL
+E281,Google Data Analytics
+E282,Google Data Analytics
+E282,Azure Fundamentals
+E283,Azure Fundamentals
+E284,Python Associate
+E284,AWS Cloud Practitioner
+E285,Python Associate
+E286,Oracle SQL
+E286,Azure Fundamentals
+E287,AWS Cloud Practitioner
+E288,AWS Cloud Practitioner
+E289,Google Data Analytics
+E289,AWS Cloud Practitioner
+E290,Power BI Data Analyst
+E290,Python Associate
+E291,Azure Fundamentals
+E292,Oracle SQL
+E293,AWS Cloud Practitioner
+E293,Power BI Data Analyst
+E294,Power BI Data Analyst
+E294,Azure Fundamentals
+E295,Python Associate
+E296,AWS Cloud Practitioner
+E297,AWS Cloud Practitioner
+E297,Azure Fundamentals
+E298,Python Associate
+E299,Azure Fundamentals
+E300,Python Associate
+E300,Power BI Data Analyst

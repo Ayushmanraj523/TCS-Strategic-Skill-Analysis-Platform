@@ -1,0 +1,609 @@
+EmployeeID,TrainingCourse
+E001,Advanced SQL
+E001,Power BI Fundamentals
+E002,Machine Learning Essentials
+E002,React Development
+E002,AWS Basics
+E003,React Development
+E003,Advanced SQL
+E003,Machine Learning Essentials
+E004,AWS Basics
+E005,AWS Basics
+E005,Machine Learning Essentials
+E005,Python for Data Analysis
+E006,Machine Learning Essentials
+E006,Python for Data Analysis
+E007,React Development
+E007,Advanced SQL
+E007,Python for Data Analysis
+E008,Python for Data Analysis
+E008,Advanced SQL
+E008,React Development
+E009,Advanced SQL
+E009,Machine Learning Essentials
+E009,React Development
+E010,Python for Data Analysis
+E011,Python for Data Analysis
+E011,Advanced SQL
+E011,Machine Learning Essentials
+E012,AWS Basics
+E012,Advanced SQL
+E013,Advanced SQL
+E013,Machine Learning Essentials
+E013,Power BI Fundamentals
+E014,React Development
+E015,Machine Learning Essentials
+E015,Power BI Fundamentals
+E015,Advanced SQL
+E016,Advanced SQL
+E016,Machine Learning Essentials
+E016,Power BI Fundamentals
+E017,Machine Learning Essentials
+E018,Python for Data Analysis
+E018,Advanced SQL
+E019,React Development
+E020,React Development
+E021,AWS Basics
+E021,Advanced SQL
+E022,Machine Learning Essentials
+E022,Python for Data Analysis
+E022,Advanced SQL
+E023,React Development
+E024,AWS Basics
+E024,Machine Learning Essentials
+E024,React Development
+E025,Machine Learning Essentials
+E026,Power BI Fundamentals
+E026,Machine Learning Essentials
+E027,Advanced SQL
+E027,Machine Learning Essentials
+E027,AWS Basics
+E028,Advanced SQL
+E029,Machine Learning Essentials
+E030,Python for Data Analysis
+E030,Machine Learning Essentials
+E031,AWS Basics
+E032,Python for Data Analysis
+E032,Machine Learning Essentials
+E032,AWS Basics
+E033,AWS Basics
+E033,Advanced SQL
+E034,Power BI Fundamentals
+E034,Python for Data Analysis
+E034,React Development
+E035,Python for Data Analysis
+E035,Advanced SQL
+E035,React Development
+E036,Python for Data Analysis
+E036,AWS Basics
+E037,Python for Data Analysis
+E037,AWS Basics
+E037,Power BI Fundamentals
+E038,React Development
+E038,Machine Learning Essentials
+E038,Python for Data Analysis
+E039,Python for Data Analysis
+E039,Machine Learning Essentials
+E039,React Development
+E040,AWS Basics
+E040,Machine Learning Essentials
+E041,Advanced SQL
+E041,AWS Basics
+E042,Machine Learning Essentials
+E042,AWS Basics
+E042,Power BI Fundamentals
+E043,React Development
+E043,AWS Basics
+E043,Machine Learning Essentials
+E044,Power BI Fundamentals
+E044,Machine Learning Essentials
+E045,Machine Learning Essentials
+E045,Advanced SQL
+E045,Power BI Fundamentals
+E046,Python for Data Analysis
+E046,React Development
+E047,React Development
+E048,Advanced SQL
+E049,React Development
+E050,Advanced SQL
+E050,Power BI Fundamentals
+E050,Machine Learning Essentials
+E051,Machine Learning Essentials
+E051,Python for Data Analysis
+E051,Advanced SQL
+E052,AWS Basics
+E052,React Development
+E052,Power BI Fundamentals
+E053,Machine Learning Essentials
+E054,Power BI Fundamentals
+E055,Machine Learning Essentials
+E055,React Development
+E056,Python for Data Analysis
+E057,React Development
+E057,AWS Basics
+E057,Advanced SQL
+E058,React Development
+E059,Machine Learning Essentials
+E059,Python for Data Analysis
+E059,Advanced SQL
+E060,React Development
+E060,AWS Basics
+E060,Power BI Fundamentals
+E061,Advanced SQL
+E062,AWS Basics
+E062,Machine Learning Essentials
+E063,Machine Learning Essentials
+E063,Advanced SQL
+E063,React Development
+E064,React Development
+E064,Machine Learning Essentials
+E064,Python for Data Analysis
+E065,Power BI Fundamentals
+E065,Machine Learning Essentials
+E066,Power BI Fundamentals
+E067,Power BI Fundamentals
+E067,AWS Basics
+E068,Python for Data Analysis
+E068,Power BI Fundamentals
+E068,AWS Basics
+E069,Python for Data Analysis
+E069,Machine Learning Essentials
+E070,Power BI Fundamentals
+E070,Machine Learning Essentials
+E070,Advanced SQL
+E071,Power BI Fundamentals
+E072,Machine Learning Essentials
+E072,AWS Basics
+E073,React Development
+E073,Machine Learning Essentials
+E074,React Development
+E075,AWS Basics
+E076,React Development
+E077,Advanced SQL
+E077,Machine Learning Essentials
+E077,React Development
+E078,React Development
+E078,Power BI Fundamentals
+E079,Power BI Fundamentals
+E080,Machine Learning Essentials
+E080,React Development
+E080,Power BI Fundamentals
+E081,React Development
+E082,Power BI Fundamentals
+E082,React Development
+E083,React Development
+E084,Python for Data Analysis
+E085,Python for Data Analysis
+E086,Machine Learning Essentials
+E086,Python for Data Analysis
+E086,AWS Basics
+E087,Python for Data Analysis
+E088,React Development
+E089,Power BI Fundamentals
+E090,AWS Basics
+E090,Python for Data Analysis
+E091,Machine Learning Essentials
+E092,Power BI Fundamentals
+E092,AWS Basics
+E093,AWS Basics
+E093,Advanced SQL
+E093,React Development
+E094,React Development
+E095,Power BI Fundamentals
+E095,Python for Data Analysis
+E096,Advanced SQL
+E097,AWS Basics
+E098,Python for Data Analysis
+E099,React Development
+E100,Python for Data Analysis
+E101,React Development
+E101,AWS Basics
+E102,React Development
+E103,React Development
+E103,Machine Learning Essentials
+E104,AWS Basics
+E104,Power BI Fundamentals
+E105,Advanced SQL
+E105,Power BI Fundamentals
+E105,React Development
+E106,Python for Data Analysis
+E107,Python for Data Analysis
+E107,React Development
+E108,Python for Data Analysis
+E108,AWS Basics
+E109,React Development
+E109,AWS Basics
+E109,Python for Data Analysis
+E110,AWS Basics
+E110,Advanced SQL
+E110,Power BI Fundamentals
+E111,Power BI Fundamentals
+E111,AWS Basics
+E112,AWS Basics
+E112,Machine Learning Essentials
+E113,Python for Data Analysis
+E113,Advanced SQL
+E113,React Development
+E114,AWS Basics
+E114,Machine Learning Essentials
+E115,Advanced SQL
+E115,Python for Data Analysis
+E116,Python for Data Analysis
+E117,Advanced SQL
+E118,Power BI Fundamentals
+E119,Power BI Fundamentals
+E119,React Development
+E119,AWS Basics
+E120,React Development
+E121,Advanced SQL
+E121,Python for Data Analysis
+E121,React Development
+E122,React Development
+E122,Machine Learning Essentials
+E123,Python for Data Analysis
+E123,AWS Basics
+E123,Advanced SQL
+E124,Advanced SQL
+E125,Power BI Fundamentals
+E125,Advanced SQL
+E126,Power BI Fundamentals
+E126,Machine Learning Essentials
+E126,React Development
+E127,AWS Basics
+E127,Machine Learning Essentials
+E127,Advanced SQL
+E128,Machine Learning Essentials
+E128,Advanced SQL
+E129,AWS Basics
+E129,Power BI Fundamentals
+E130,Advanced SQL
+E131,AWS Basics
+E132,AWS Basics
+E133,Power BI Fundamentals
+E133,Python for Data Analysis
+E134,Python for Data Analysis
+E134,Power BI Fundamentals
+E135,Advanced SQL
+E135,Python for Data Analysis
+E136,Advanced SQL
+E136,Python for Data Analysis
+E136,Machine Learning Essentials
+E137,React Development
+E137,Advanced SQL
+E137,AWS Basics
+E138,Python for Data Analysis
+E138,Machine Learning Essentials
+E139,Power BI Fundamentals
+E140,Advanced SQL
+E140,Power BI Fundamentals
+E140,Machine Learning Essentials
+E141,React Development
+E142,Power BI Fundamentals
+E142,Machine Learning Essentials
+E142,AWS Basics
+E143,Python for Data Analysis
+E143,Advanced SQL
+E144,AWS Basics
+E144,Advanced SQL
+E144,Python for Data Analysis
+E145,Advanced SQL
+E145,Python for Data Analysis
+E146,Advanced SQL
+E146,AWS Basics
+E147,React Development
+E147,Power BI Fundamentals
+E148,AWS Basics
+E149,React Development
+E150,Advanced SQL
+E151,AWS Basics
+E151,Advanced SQL
+E152,Machine Learning Essentials
+E153,React Development
+E153,Machine Learning Essentials
+E153,Power BI Fundamentals
+E154,Machine Learning Essentials
+E155,Machine Learning Essentials
+E155,Python for Data Analysis
+E155,AWS Basics
+E156,React Development
+E156,Power BI Fundamentals
+E156,AWS Basics
+E157,Python for Data Analysis
+E157,Power BI Fundamentals
+E157,Advanced SQL
+E158,AWS Basics
+E158,Python for Data Analysis
+E158,Advanced SQL
+E159,Advanced SQL
+E159,Python for Data Analysis
+E159,Machine Learning Essentials
+E160,AWS Basics
+E161,Python for Data Analysis
+E161,Advanced SQL
+E162,Advanced SQL
+E163,Advanced SQL
+E163,React Development
+E163,AWS Basics
+E164,Python for Data Analysis
+E164,Machine Learning Essentials
+E164,Power BI Fundamentals
+E165,AWS Basics
+E166,Python for Data Analysis
+E166,Machine Learning Essentials
+E166,React Development
+E167,AWS Basics
+E168,Python for Data Analysis
+E168,Machine Learning Essentials
+E168,Advanced SQL
+E169,Machine Learning Essentials
+E169,Python for Data Analysis
+E170,Python for Data Analysis
+E170,Advanced SQL
+E171,Python for Data Analysis
+E172,AWS Basics
+E173,Advanced SQL
+E173,AWS Basics
+E173,Machine Learning Essentials
+E174,Power BI Fundamentals
+E174,Advanced SQL
+E174,Machine Learning Essentials
+E175,AWS Basics
+E175,Machine Learning Essentials
+E175,Python for Data Analysis
+E176,Advanced SQL
+E176,Machine Learning Essentials
+E177,AWS Basics
+E177,Machine Learning Essentials
+E178,Machine Learning Essentials
+E178,Python for Data Analysis
+E178,Advanced SQL
+E179,Python for Data Analysis
+E179,React Development
+E179,Advanced SQL
+E180,React Development
+E181,Machine Learning Essentials
+E181,Python for Data Analysis
+E182,Machine Learning Essentials
+E183,Machine Learning Essentials
+E183,AWS Basics
+E184,Power BI Fundamentals
+E185,Python for Data Analysis
+E185,Advanced SQL
+E185,Power BI Fundamentals
+E186,Python for Data Analysis
+E186,Machine Learning Essentials
+E186,React Development
+E187,React Development
+E187,AWS Basics
+E188,Machine Learning Essentials
+E188,Python for Data Analysis
+E189,Advanced SQL
+E189,AWS Basics
+E189,Power BI Fundamentals
+E190,Python for Data Analysis
+E190,Advanced SQL
+E190,AWS Basics
+E191,Advanced SQL
+E191,Machine Learning Essentials
+E192,Advanced SQL
+E192,React Development
+E193,AWS Basics
+E193,Power BI Fundamentals
+E193,React Development
+E194,Python for Data Analysis
+E194,Machine Learning Essentials
+E195,React Development
+E195,Python for Data Analysis
+E195,AWS Basics
+E196,AWS Basics
+E197,Advanced SQL
+E197,React Development
+E197,Python for Data Analysis
+E198,React Development
+E198,Power BI Fundamentals
+E198,Machine Learning Essentials
+E199,Advanced SQL
+E199,Machine Learning Essentials
+E200,AWS Basics
+E200,Power BI Fundamentals
+E201,Advanced SQL
+E201,Machine Learning Essentials
+E202,Power BI Fundamentals
+E203,Python for Data Analysis
+E203,Advanced SQL
+E203,Power BI Fundamentals
+E204,Advanced SQL
+E205,AWS Basics
+E205,Python for Data Analysis
+E205,Power BI Fundamentals
+E206,Power BI Fundamentals
+E206,Machine Learning Essentials
+E206,React Development
+E207,Advanced SQL
+E208,Advanced SQL
+E208,React Development
+E208,AWS Basics
+E209,Advanced SQL
+E209,Power BI Fundamentals
+E209,AWS Basics
+E210,Machine Learning Essentials
+E211,Python for Data Analysis
+E211,Machine Learning Essentials
+E211,Power BI Fundamentals
+E212,Machine Learning Essentials
+E212,AWS Basics
+E213,Power BI Fundamentals
+E213,Machine Learning Essentials
+E213,React Development
+E214,Power BI Fundamentals
+E214,Python for Data Analysis
+E215,AWS Basics
+E216,React Development
+E216,Advanced SQL
+E217,React Development
+E217,AWS Basics
+E217,Machine Learning Essentials
+E218,Machine Learning Essentials
+E218,React Development
+E218,Advanced SQL
+E219,Machine Learning Essentials
+E219,Advanced SQL
+E220,Advanced SQL
+E220,AWS Basics
+E221,Advanced SQL
+E221,React Development
+E222,AWS Basics
+E223,Machine Learning Essentials
+E224,Power BI Fundamentals
+E224,Machine Learning Essentials
+E225,Power BI Fundamentals
+E225,React Development
+E226,Advanced SQL
+E227,React Development
+E227,Power BI Fundamentals
+E227,Python for Data Analysis
+E228,Advanced SQL
+E228,React Development
+E229,Machine Learning Essentials
+E230,Machine Learning Essentials
+E230,AWS Basics
+E230,Advanced SQL
+E231,React Development
+E232,AWS Basics
+E232,React Development
+E233,Advanced SQL
+E234,Python for Data Analysis
+E234,Advanced SQL
+E235,Power BI Fundamentals
+E235,AWS Basics
+E236,Python for Data Analysis
+E236,React Development
+E236,Power BI Fundamentals
+E237,Power BI Fundamentals
+E238,Python for Data Analysis
+E238,AWS Basics
+E239,Machine Learning Essentials
+E239,React Development
+E240,AWS Basics
+E240,React Development
+E240,Machine Learning Essentials
+E241,Machine Learning Essentials
+E241,Advanced SQL
+E242,React Development
+E243,Python for Data Analysis
+E244,Power BI Fundamentals
+E245,React Development
+E245,Python for Data Analysis
+E245,AWS Basics
+E246,Python for Data Analysis
+E247,Machine Learning Essentials
+E247,Power BI Fundamentals
+E247,Python for Data Analysis
+E248,Advanced SQL
+E248,AWS Basics
+E249,Advanced SQL
+E250,Power BI Fundamentals
+E250,Python for Data Analysis
+E251,AWS Basics
+E251,Python for Data Analysis
+E252,AWS Basics
+E252,Machine Learning Essentials
+E253,Power BI Fundamentals
+E253,Advanced SQL
+E254,Machine Learning Essentials
+E255,Power BI Fundamentals
+E255,Python for Data Analysis
+E255,Advanced SQL
+E256,Machine Learning Essentials
+E256,Python for Data Analysis
+E257,Power BI Fundamentals
+E258,Advanced SQL
+E258,Machine Learning Essentials
+E258,Power BI Fundamentals
+E259,Machine Learning Essentials
+E260,Advanced SQL
+E260,Machine Learning Essentials
+E260,React Development
+E261,Advanced SQL
+E261,React Development
+E262,React Development
+E262,Advanced SQL
+E263,React Development
+E263,Machine Learning Essentials
+E263,AWS Basics
+E264,Power BI Fundamentals
+E264,Python for Data Analysis
+E265,Machine Learning Essentials
+E266,Machine Learning Essentials
+E266,Power BI Fundamentals
+E267,Machine Learning Essentials
+E267,Python for Data Analysis
+E267,AWS Basics
+E268,Advanced SQL
+E268,Power BI Fundamentals
+E268,React Development
+E269,Power BI Fundamentals
+E270,Python for Data Analysis
+E270,AWS Basics
+E270,Advanced SQL
+E271,React Development
+E271,AWS Basics
+E272,Power BI Fundamentals
+E272,Machine Learning Essentials
+E273,Python for Data Analysis
+E274,AWS Basics
+E274,Power BI Fundamentals
+E275,React Development
+E275,AWS Basics
+E275,Machine Learning Essentials
+E276,Power BI Fundamentals
+E276,React Development
+E276,Machine Learning Essentials
+E277,Power BI Fundamentals
+E278,AWS Basics
+E278,React Development
+E278,Machine Learning Essentials
+E279,Python for Data Analysis
+E279,React Development
+E279,Power BI Fundamentals
+E280,Power BI Fundamentals
+E280,Machine Learning Essentials
+E281,Python for Data Analysis
+E281,AWS Basics
+E281,React Development
+E282,AWS Basics
+E283,React Development
+E283,Power BI Fundamentals
+E284,Advanced SQL
+E284,Python for Data Analysis
+E284,Power BI Fundamentals
+E285,AWS Basics
+E286,React Development
+E287,Advanced SQL
+E287,Power BI Fundamentals
+E287,React Development
+E288,Python for Data Analysis
+E288,Power BI Fundamentals
+E288,AWS Basics
+E289,Advanced SQL
+E290,Python for Data Analysis
+E291,Python for Data Analysis
+E292,React Development
+E293,Power BI Fundamentals
+E293,Machine Learning Essentials
+E293,Python for Data Analysis
+E294,Power BI Fundamentals
+E295,React Development
+E295,Machine Learning Essentials
+E295,Advanced SQL
+E296,Advanced SQL
+E296,AWS Basics
+E296,Python for Data Analysis
+E297,AWS Basics
+E298,Machine Learning Essentials
+E298,Advanced SQL
+E298,AWS Basics
+E299,React Development
+E300,React Development
+E300,Power BI Fundamentals
+E300,Machine Learning Essentials
